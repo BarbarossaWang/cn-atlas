@@ -1,3 +1,5 @@
+
+
 # China Atlas GeoJSON/TopoJSON
 
 This repository provides a convenient redistribution of China's cartographic boundary shapfiles that derived from the [ruiduobao/shengshixian.com](https://github.com/ruiduobao/shengshixian.com), 2023 edition as TopoJSON and GeoJSON.
@@ -71,7 +73,7 @@ console.log(cnAtlas)
 ### Donwload data by NPM
 
 ```sh
-npm instal cn-atlas
+npm install cn-atlas
 ```
 
 ```js
